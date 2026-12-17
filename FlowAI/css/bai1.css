@@ -1,0 +1,356 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 80%;
+}
+nav{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eaeaea;
+    margin-bottom: 50px;
+}
+nav h1 {
+    font-size: 24px;
+    color: #000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #845ef7;
+}
+
+nav a:last-child {
+    background-color: #845ef7;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.gioithieu{
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns:repeat(2, 1fr) ;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    margin-bottom: 80px;
+
+}
+
+#thongbao {
+    display: inline-block;
+    background-color: #f3f0ff;
+    color: #845ef7;
+    padding: 5px 15px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.gioithieu a{
+    display: inline-block;
+    background-color: #f3f0ff;
+    color: #592ae6;
+    padding: 5px 15px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: 600;
+
+}
+
+.noidung h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.thongtinphu{
+    display: flex;
+}
+
+.thongtinphu strong {
+  
+    font-size: 1.5rem;
+    color: #000;
+
+}
+
+.gioithieu img {
+    width: 100%; 
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.title h2{
+    font-size: 14px;
+    color: #845ef7;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.title h3{
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.title p {
+    color: #666;
+    max-width: 600px;
+}
+
+#tinhnangchinh{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:'tt tt tt'
+                        'tn1 tn2 tn3'
+                        'tn4 tn5 tn6';
+    gap: 20px;
+    margin-bottom: 80px;
+}
+
+#tinhnangchinh .title {
+    grid-area: tt;
+}
+.tn1 { grid-area: tn1; }
+.tn2 { grid-area: tn2; }
+.tn3 { grid-area: tn3; }
+.tn4 { grid-area: tn4; }
+.tn5 { grid-area: tn5; }
+.tn6 { grid-area: tn6; }
+
+
+.tinhnang{
+   display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #fcfcfc;
+    border: 1px solid #eaeaea;
+
+}
+
+.tinhnang .icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.tinhnang h4 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.tinhnang p:last-child {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+#cachhoatdong {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+#cachhoatdong .title {
+    grid-column: 1 / -1; 
+}
+
+#cachhoatdong > div:not(.title) {
+    padding: 10px;
+}
+
+#cachhoatdong img {
+    margin-bottom: 15px;
+}
+
+#cachhoatdong h4 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+#banggia {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    margin-bottom: 80px;
+}
+
+#banggia .title {
+    grid-column: 1 / -1; 
+}
+
+#banggia > div:not(.title) {
+    border: 1px solid #eaeaea;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+#banggia > div:nth-child(3) { 
+    border: 2px solid #845ef7;
+    box-shadow: 0 10px 30px rgba(132, 94, 247, 0.15);
+    position: relative;
+
+}
+    
+
+#banggia h4 { font-size: 1.5rem; }
+#banggia ul { list-style: none; margin: 20px 0; text-align: left; }
+#banggia li { margin-bottom: 15px; color: #555; }
+#banggia li::before { content: "✓ "; color: #845ef7; } 
+
+
+#banggia a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    background: #f1f1f1;
+    color: #333;
+    width: 100%;
+    font-weight: bold;
+}
+
+#banggia > div:nth-child(3) a {
+    background: #845ef7;
+    color: white;
+}
+
+
+#danhgia {
+    margin-bottom: 80px;
+}
+
+#danhgia > div:last-child {
+    display: flex;
+    
+    gap: 30px;
+}
+
+#danhgia > div:last-child > div {
+    flex: 1;
+    background: #fff;
+    border: 1px solid #eaeaea;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+#danhgia p:first-child {
+     color: #f5a623; 
+     margin-bottom: 15px; 
+     letter-spacing: 2px; 
+    } 
+#danhgia p:nth-child(2) { 
+    font-style: italic;
+     margin-bottom: 20px; 
+     color: #555; }
+
+#bieumau {
+    background: linear-gradient(135deg, #7b4397, #dc2430); 
+    
+    padding: 60px 40px;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+#bieumau .title h2, 
+#bieumau .title p {
+    color: white; 
+}
+
+#bieumau form {
+    margin: 30px 0;
+}
+
+#bieumau input {
+    padding: 15px 20px;
+    width: 300px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    margin-right: 10px;
+}
+
+#bieumau button {
+    padding: 15px 30px;
+    border-radius: 25px;
+    border: none;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#bieumau button:hover {
+    background: #333;
+}
+
+#bieumau .title > div {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 0.9rem;
+}
+
+footer > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+footer > div:first-child > div:first-child {
+    flex: 2; /* Cột Logo & mô tả chiếm nhiều không gian hơn */
+}
+
+footer > div:first-child > div:not(:first-child) {
+    flex: 1; /* 3 cột menu chia đều nhau */
+}
+
+footer h4 { margin-bottom: 20px; font-size: 1.1rem;}
+footer ul { list-style: none; }
+footer li { margin-bottom: 10px; }
+footer a { text-decoration: none; color: #666; transition: color 0.3s; }
+footer a:hover { color: #845ef7; }
+
+footer hr { border: none; border-top: 1px solid #eaeaea; margin-bottom: 20px; }
+
+footer > div:last-child {
+    display: flex;
+    justify-content: space-between;
+    color: #999;
+    padding-bottom: 40px;
+    font-size: 0.9rem;
+}
+
+footer > div:last-child a {
+    margin-left: 20px;
+}

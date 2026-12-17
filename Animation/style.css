@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    background: linear-gradient(135deg, #171d38 0%, #132f56 100%);
+}
+
+.wrapper {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+
+}
+
+.background {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    width: 250px;
+    padding: 25px;
+    margin: 25px;
+    border: 0px solid #000;
+    border-radius: 5%;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 0.2px solid rgba(255, 255, 255, 0.05);
+}
+
+.background2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    width: 250px;
+    padding: 25px;
+    margin: 25px;
+
+}
+
+.box {
+    display: flex;
+    width: 100px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    background-color: beige;
+}
+
+.box1,
+.box2,
+.box3,
+.box4,
+.box5,
+.box6 {
+    transition: all 1s ease-out;
+}
+
+.box1:hover {
+    transform: scale(1.35);
+}
+
+.box2:hover {
+    transform: rotate(45deg);
+}
+
+.box3:hover {
+    transform: translateY(-25px);
+}
+
+.box4:hover {
+    transform: skewX(-15deg);
+}
+
+.box5:hover {
+    transform: scale(1.2) rotate(25deg) translateY(-15px);
+}
+
+.box6:hover {
+    transform: rotateY(180deg);
+}
+
+.box7 {
+    transform-origin: bottom center;
+    animation: bounce 1s ease infinite;
+}
+
+.box8 {
+    border-radius: 50%;
+    animation: pulse 2s ease-in infinite alternate;
+}
+
+.box9 {
+    animation: spin 2s linear infinite;
+}
+
+.box10 {
+    animation: slide 2s ease infinite alternate;
+}
+
+.box11 {
+    animation: color 5s ease infinite alternate;
+}
+
+.box12 {
+    animation: shake 500ms ease-out infinite alternate;
+}
+
+.box13 {
+    border-radius: 50%;
+    animation: float 2s ease infinite alternate;
+}
+
+.box14 {
+    background-color: rgba(255, 255, 255, 0) ;
+    border-radius: 50%;
+    
+    border: 5px solid #d88181;
+    
+
+    animation: loading 1s linear infinite ;
+}
+
+.box1,
+.box7 {
+    background: linear-gradient(135deg, #667bdf 0%, #724fa9 100%);
+}
+
+.box2,
+.box8 {
+    background: linear-gradient(135deg, #f18def 0%, #f55e81 100%);
+}
+
+.box3,
+.box9 {
+    background: linear-gradient(135deg, #45b4fc 0%, #88cfff 100%);
+}
+
+.box4,
+.box10 {
+    background: linear-gradient(135deg, #41ed90 0%, #38f6cd 100%);
+}
+
+.box5,
+.box11 {
+    background: linear-gradient(135deg, #fb7e8f 0%, #fdd24e 100%);
+}
+
+.box6,
+.box12 {
+    background: linear-gradient(135deg, #ae94d5 0%, #efbde8 100%);
+}
+
+.box13 {
+    background: linear-gradient(135deg, #FF6660 0%, #F05B31 100%);
+}
+
+
+@keyframes bounce {
+    0% {
+        transform: translateY(-50px);
+    }
+
+    50% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(-50px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1.5);
+        opacity: 0.2;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(-50px);
+        opacity: 0.2;
+    }
+
+    100% {
+        transform: translateX(50px);
+        opacity: 1;
+    }
+}
+
+@keyframes color {
+    0% {
+        background: #f75858;
+    }
+
+    20% {
+        background: #f79d58;
+    }
+
+    40% {
+        background: #c1ed3c;
+    }
+
+    60% {
+        background: #58f788;
+    }
+
+    80% {
+        background: #58baf7;
+    }
+
+    100% {
+        background: #ec58f7;
+    }
+
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(-10px);
+    }
+
+    20% {
+        transform: translateX(10px);
+    }
+
+    40% {
+        transform: translateX(-10px);
+    }
+
+    80% {
+        transform: translateX(10px);
+    }
+
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+        box-shadow: 0 0 10px #ed8341;
+    }
+
+    100% {
+        transform: translateY(-30px);
+        box-shadow: 0 20px 50px #ed8341;
+    }
+}
+
+@keyframes loading {
+    0% {
+        transform: rotate(0deg);
+        border-top-color:  #ebb810;
+    }
+
+    100% {
+        transform: rotate(360deg);
+        border-top-color:  #e25c4b;
+    }
+}
